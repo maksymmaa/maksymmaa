@@ -24,7 +24,7 @@ I enjoy solving real-world problems through code, continuously learning new tech
 | Category | Technologies & Tools |
 | :--- | :--- |
 | **Programming Languages** | Python, C++, Java, Object Pascal |
-| **Backend** | Python, OOP, REST APIs, JSON, File Handling |
+| **Backend** | Python, HTTP, REST API |
 | **Databases** | MySQL |
 | **Testing** | pytest, Unit Testing |
 | **Developer Tools** | Git, GitHub, PyCharm, Visual Studio Code |
